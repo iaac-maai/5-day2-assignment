@@ -37,7 +37,7 @@ Model weight files are hosted on Hugging Face and are not stored in this reposit
 
 ## How to run
 
-Use Python 3.11 from the repository root:
+Use Python 3.12 from the repository root:
 
 ```bash
 python -m venv .venv
